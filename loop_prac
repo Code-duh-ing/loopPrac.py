@@ -1,0 +1,5 @@
+""" Below are examples of how a loop outputs data. """
+
+grips = ["Blood", "Sweat", "and Tears"]
+for x in grips:
+    print(x)
